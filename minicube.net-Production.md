@@ -4,6 +4,12 @@
 GitHub repository https://github.com/od1969/TP_AVR  
 ThinkPadのキーボードモジュールをUSB接続にて使用するためのキーボードコントローラー基板です。  
   
+# 4桁7セグメント表示基板 QDSP  
+<img src="https://github.com/minicube/overview/blob/main/image/QDSP.jpg" height=300px>
+  
+GitHub repository https://github.com/od1969/QDSP/  
+HP QDSP-6064ピンコンパチブルで動作する4桁7セグメント表示基板です。  
+  
 # ピンセットケース
 <img src="https://github.com/minicube/overview/blob/main/image/Tweezers_CP.JPG" height=300px> 
   
@@ -25,10 +31,4 @@ https://github.com/od1969/DSA
 https://github.com/od1969/Big  
 https://github.com/od1969/Cube  
 自作キーボード用キーキャップの3Dデータ(STL)を公開しています。  
-  
-# 4桁7セグメント表示基板 QDSP  
-<img src="https://github.com/minicube/overview/blob/main/image/QDSP.jpg" height=300px>
-  
-GitHub repository https://github.com/od1969/QDSP/  
-HP QDSP-6064ピンコンパチブルで動作する4桁7セグメント表示基板です。  
 
