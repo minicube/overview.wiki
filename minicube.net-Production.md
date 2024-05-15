@@ -20,8 +20,8 @@ Starlinkアンテナを単管パイプに取り付けるためのジョイント
 # 自作キーボード用 キーキャップ
 <img src="https://github.com/minicube/overview/blob/main/image/DSA_keyCap.jpg" height=300px> 
   
-GitHub repository
-https://github.com/od1969/DSA
-https://github.com/od1969/Big
-https://github.com/od1969/Cube 
-自作キーボード用キーキャップの3Dデータ(STL)を公開しています。
+GitHub repository  
+https://github.com/od1969/DSA  
+https://github.com/od1969/Big  
+https://github.com/od1969/Cube  
+自作キーボード用キーキャップの3Dデータ(STL)を公開しています。  
