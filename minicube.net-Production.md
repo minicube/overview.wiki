@@ -4,5 +4,8 @@ GitHub repository https://github.com/od1969/TP_AVR
 ThinkPadのキーボードモジュールをUSB接続にて使用するためのキーボードコントローラー基板です。  
   
 # ピンセットケース
-
+![](https://github.com/minicube/overview/blob/main/image/Tweezers_CP.JPG)  
+GitHub repository https://github.com/od1969/Tweezers-CP  
+ピンセット、精密ドライバーなどを収納できるポータブルケースです。  
+  
 # 単管パイプジョイント
