@@ -34,7 +34,7 @@ https://github.com/od1969/Cube
 
 # KNOPARE 2Dデータ 3Dサンプル
 <img src="https://github.com/minicube/overview/blob/main/image/KNOPARE.jpg" height=300px> 
-
-GitHub repository https://github.com/od1969/KNOPARE
-IKEA KNOPARE クノーパレの追加パーツを作成するための2Dデータです。
+  
+GitHub repository https://github.com/od1969/KNOPARE  
+IKEA KNOPARE クノーパレの追加パーツを作成するための2Dデータと3Dサンプルです。
 
