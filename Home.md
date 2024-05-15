@@ -7,18 +7,18 @@ minicube.netは自主制作ハードウェアの開発、作成を行ってい�
 電子部品やモジュールなど単体では使用できない部品や機材を、変換基板や変換アダプタ、ジョイントを使うことにより便利使うお手伝いをしています。 
 
 # minicube.net Production
-## キーボードコントロールボード
-<img src="https://github.com/minicube/overview/blob/main/image/TP_AVR_V1.02.JPG" height=300px>
-  
-GitHub repository https://github.com/od1969/TP_AVR  
-ThinkPadのキーボードモジュールをUSB接続にて使用するためのキーボードコントローラー基板です。  
-  
 ## 4桁7セグメント表示基板 QDSP  
 <img src="https://github.com/minicube/overview/blob/main/image/QDSP.jpg" height=300px>
   
 GitHub repository https://github.com/od1969/QDSP/  
 HP QDSP-6064ピンコンパチブルで動作する4桁7セグメント表示基板です。  
   
+## キーボードコントロールボード
+<img src="https://github.com/minicube/overview/blob/main/image/TP_AVR_V1.02.JPG" height=300px>
+  
+GitHub repository https://github.com/od1969/TP_AVR  
+ThinkPadのキーボードモジュールをUSB接続にて使用するためのキーボードコントローラー基板です。  
+    
 ## ピンセットケース
 <img src="https://github.com/minicube/overview/blob/main/image/Tweezers_CP.JPG" height=300px> 
   
