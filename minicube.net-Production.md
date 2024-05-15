@@ -38,3 +38,8 @@ https://github.com/od1969/Cube
 GitHub repository https://github.com/od1969/KNOPARE  
 IKEA KNOPARE クノーパレの追加パーツを作成するための2Dデータと3Dサンプルです。
 
+# もじゃ 3DBenchy
+<img src="https://github.com/od1969/Moja_3DBenchy/blob/main/Moja_3DBenchy.png" height=300px>
+  
+GitHub repository https://github.com/od1969/Moja_3DBenchy  
+3Dプリンタにて造形失敗した際の写真です。
