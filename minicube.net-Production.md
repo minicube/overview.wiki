@@ -1,5 +1,5 @@
 # キーボードコントロールボード
-<img src="https://github.com/minicube/overview/blob/main/image/TP_AVR_V1.02.JPG" height=100px>  
+<img src="https://github.com/minicube/overview/blob/main/image/TP_AVR_V1.02.JPG" height=500px>  
 GitHub repository https://github.com/od1969/TP_AVR  
 ThinkPadのキーボードモジュールをUSB接続にて使用するためのキーボードコントローラー基板です。  
   
