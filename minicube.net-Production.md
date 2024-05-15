@@ -18,7 +18,7 @@ GitHub repository https://github.com/od1969/Tweezers-CP
 Starlinkアンテナを単管パイプに取り付けるためのジョイントです。
 
 # 自作キーボード用 キーキャップ
-<img src="https://github.com/minicube/overview/blob/main/image/DSA_keyCap.JPG" height=300px> 
+<img src="https://github.com/minicube/overview/blob/main/image/DSA_keyCap.jpg" height=300px> 
   
 GitHub repository
 https://github.com/od1969/DSA
