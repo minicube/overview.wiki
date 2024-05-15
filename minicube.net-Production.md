@@ -16,3 +16,12 @@ GitHub repository https://github.com/od1969/Tweezers-CP
 
 災害支援向け GitHub repository https://github.com/od1969/Starlink_Pipe_Joint  
 Starlinkアンテナを単管パイプに取り付けるためのジョイントです。
+
+# 自作キーボード用 キーキャップ
+<img src="https://github.com/minicube/overview/blob/main/image/DSA_keyCap.JPG" height=300px> 
+  
+GitHub repository
+https://github.com/od1969/DSA
+https://github.com/od1969/Big
+https://github.com/od1969/Cube 
+自作キーボード用キーキャップの3Dデータ(STL)を公開しています。
